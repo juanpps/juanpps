@@ -39,7 +39,7 @@ modo:     aprendo algo cada día
 3. **La IA ejecuta conmigo.**
 4. **Reviso, pruebo y lo pongo a andar.**
 
-> Lo mío no es escribir cada línea a mano: es saber qué construir, cómo pedirlo y revisar que funcione.
+> Entiendo el problema, diseño la solución y dirijo a los agentes que la construyen.
 
 <img src="./assets/magnus/bar-proyectos.png" alt="proyectos" width="100%"/>
 
@@ -109,15 +109,29 @@ En [@magnus.devv](https://www.instagram.com/magnus.devv/) publico en cuatro carp
 - 🔴 **Fricción detectada:** problemas en flujos y negocios, y cómo los resuelve el software.
 - 🔵 **Por qué importa:** tecnología con historia y filosofía.
 
-<img src="./assets/magnus/bar-herramientas.png" alt="herramientas" width="100%"/>
+<img src="./assets/magnus/bar-herramientas.png" alt="habilidades" width="100%"/>
 
 ### Con lo que construyo
 
 Yo decido qué se construye y cómo; la IA y estas herramientas lo ejecutan conmigo.
 
 <p>
-<img src="https://skillicons.dev/icons?i=nextjs,supabase,ts,tailwind,firebase,appwrite,astro,python,java,linux,debian,githubactions,vercel,netlify&theme=dark" alt="Next.js, Supabase, TypeScript, Tailwind, Firebase, Appwrite, Astro, Python, Java, Linux, Debian, GitHub Actions, Vercel, Netlify"/>
+<img src="https://skillicons.dev/icons?i=nextjs,ts,supabase,firebase,appwrite,astro,tailwind,flutter,docker,threejs,cloudflare,vercel,netlify,githubactions,linux&theme=dark" alt="Next.js, TypeScript, Supabase, Firebase, Appwrite, Astro, Tailwind, Flutter, Docker, Three.js, Cloudflare, Vercel, Netlify, GitHub Actions, Linux"/>
 </p>
+
+- **Dirigir agentes de IA:** Claude Code, Codex, Antigravity, Hermes Agent, OpenClaw, MCPs, skills, orquestación de agentes y arquitectura de software.
+- **Construir:** Next.js, TypeScript, Supabase, Firebase, Appwrite, Astro, Tailwind y Flutter.
+- **Automatizar:** bots de WhatsApp con Docker y Evolution API, Playwright y edición con IA.
+- **Animación y video:** GSAP, Framer Motion, Three.js, Remotion y HeyGen.
+- **Publicar:** VPS, Cloudflare, Vercel, Netlify, GitHub Actions, y Linux desde Termux.
+
+<img src="./assets/magnus/bar-negocio.png" alt="más allá del código" width="100%"/>
+
+- **Detectar fricciones:** Voltag Gym pasó de estar escondido en internet a recibir gente nueva con su landing.
+- **Conseguir y atender clientes locales:** MagnusCode trabaja con clientes reales, como Casa Lamad, Voltag Gym y Método Raptor.
+- **Diseñar para donde está la gente:** MiWapi funciona con 3G y en celulares de gama baja en Magüí Payán.
+- **Llevar una idea hasta el uso diario:** MiQuiebra, la app con la que manejo mi plata y mis negocios todos los días.
+- **Explicar tecnología en público:** construyo y aprendo en [@magnus.devv](https://www.instagram.com/magnus.devv/).
 
 **Fuera del código:** calistenia, Ultimate Frisbee, moto por Cali, salsa de Rubén Blades y Willie Colón, Alcolirykoz, café, Marco Aurelio y Camus.
 
